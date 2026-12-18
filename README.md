@@ -1,33 +1,30 @@
 <h2 align="center">
-  <img src="https://media.tenor.com/rh5zyQXOGHwAAAAi/funny-funny-fog.gif" alt="Funny Funny Fog Sticker" width="50px"> Olá, eu sou Gabriel! <img src="https://media.tenor.com/rh5zyQXOGHwAAAAi/funny-funny-fog.gif" alt="Funny Funny Fog Sticker" width="50px">
+  <img src="https://media.tenor.com/rh5zyQXOGHwAAAAi/funny-funny-fog.gif" alt="Funny Funny Fog Sticker" width="50px"> Oi! <img src="https://media.tenor.com/rh5zyQXOGHwAAAAi/funny-funny-fog.gif" alt="Funny Funny Fog Sticker" width="50px">
 </h2>
 
-<p align="center">
-  <img src="https://media.tenor.com/YeRznHcSFIUAAAAi/cat.gif" alt="Excited Dog Gif" width="200px" />
-</p>
-
-<p align="center">
-  Desenvolvedor Backend. Atualmente estou cursando o Tecnológo em Análise e Desenvolvimento de Sistemas pelo IFPI.
-</p>
+<img align="left" src="https://media.tenor.com/YeRznHcSFIUAAAAi/cat.gif" alt="Gif de gato animado" width="200px" />
 
 <div align="center">
+  <p>
+    Desenvolvedor Backend. Atualmente estou cursando o Tecnólogo em Análise e Desenvolvimento de Sistemas pelo IFPI.
+  </p>
+
   <h3>
     Você também pode me encontrar e entrar em contato pelos canais abaixo:
   </h3>
 
-  <a href="https://www.linkedin.com/in/seu-linkedin-aqui" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  <a href="https://www.linkedin.com/in/seu-linkedin-aqui">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-
   <a href="mailto:seuemail@email.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
-
-  <a href="https://instagram.com/seu-usuário-instagram-aqui" target="_blank">
-    <img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
+  <a href="https://instagram.com/seu-usuario-instagram-aqui">
+    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
 </div>
 
+<br clear="left" />
 <div align="center">
   -
 </div>
