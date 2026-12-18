@@ -24,13 +24,10 @@
   </a>
 </div>
 
-<br clear="left" />
-<div align="center">
-  -
-</div>
+<br/>
 
 <div align="center">
-
+  <p><strong>MINHA CAIXA DE FERRAMENTA:</strong></p>
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-plain.svg" />
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
   <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/reactnative/reactnative-original.svg" />
@@ -49,6 +46,14 @@
 </div>
 
 ---
+
+<div align="left">
+  <p><strong>MEU PROJETOS:</strong></p>
+  <ul>
+    <li></li>
+  </ul>
+</div>
+
 
 <div align="center">
   <picture>
